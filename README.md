@@ -9,3 +9,14 @@ Data from the Peterson Institute working paper: [The Origins of the Superrich: T
 Working paper: https://www.piie.com/sites/default/files/documents/wp16-1.pdf
 
 Data download source: https://www.piie.com/sites/default/files/wp16-1.zip
+
+## Files
+
+`all.csv` was made from the Excel file. The rest are the Peterson Institute's own files, unchanged: they matched its download exactly on 29 December 2026.
+
+- `all.csv`: the main table as CSV, for 1996, 2001 and 2014.
+- `Billionaires1996-2014.dta`: every year from 1996 to 2015, with fewer details.
+- [Additional data for book figures](https://github.com/rufuspollock/billionaire-characteristics/tree/main/Additional%20data%20for%20book%20figures), used in the book *Rich People Poor Countries*.
+- Stata code for the [book](https://github.com/rufuspollock/billionaire-characteristics/tree/main/Do%20files%20to%20create%20book%20figures) and [working paper](https://github.com/rufuspollock/billionaire-characteristics/tree/main/Do%20files%20to%20create%20Working%20Paper%20figures) figures.
+
+The download and its guide name no licence.

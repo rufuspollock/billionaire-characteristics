@@ -1,0 +1,208 @@
+{
+  "name": "billionaire-characteristics",
+  "title": "Billionaire Characteristics Database",
+  "description": "Who the world's billionaires were in 1996, 2001 and 2014, and whether they made or inherited their wealth, with their industry, company and country. Compiled by Caroline Freund and Sarah Oliver at the Peterson Institute for International Economics from the Forbes lists.",
+  "homepage": "https://www.piie.com/publications/working-papers/origins-superrich-billionaire-characteristics-database",
+  "sources": [
+    {
+      "title": "Peterson Institute for International Economics, Working Paper 16-1 (2016)",
+      "path": "https://www.piie.com/sites/default/files/wp16-1.zip"
+    }
+  ],
+  "resources": [
+    {
+      "name": "billionaires",
+      "path": "all.csv",
+      "title": "Billionaires in 1996, 2001 and 2014",
+      "description": "One row per billionaire per year, with 30 columns on wealth, origin and company.",
+      "format": "csv",
+      "bytes": 889012,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the Forbes list: 1996, 2001 or 2014"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Individual or family on the billionaires list"
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank on the list that year"
+          },
+          {
+            "name": "citizenship",
+            "type": "string",
+            "description": "Country of citizenship"
+          },
+          {
+            "name": "countrycode",
+            "type": "string",
+            "description": "3-letter ISO code of the country of citizenship"
+          },
+          {
+            "name": "networthusbillion",
+            "type": "number",
+            "description": "Net worth, billions of current US dollars"
+          },
+          {
+            "name": "selfmade",
+            "type": "string",
+            "description": "Self-made or inherited"
+          },
+          {
+            "name": "typeofwealth",
+            "type": "string",
+            "description": "How the wealth was made: inherited, founder, executive, politically connected or resource-related, or finance"
+          },
+          {
+            "name": "gender",
+            "type": "string",
+            "description": "Gender as recorded in the source"
+          },
+          {
+            "name": "age",
+            "type": "integer",
+            "description": "Age, as recorded in the source"
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "Industry, based on Kaplan and Rauh (2013)"
+          },
+          {
+            "name": "IndustryAggregates",
+            "type": "string",
+            "description": "Broad industry category"
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region of the country of citizenship"
+          },
+          {
+            "name": "north",
+            "type": "integer",
+            "description": "1 for advanced economies, 0 for emerging markets"
+          },
+          {
+            "name": "politicalconnection",
+            "type": "integer",
+            "description": "1 if linked to a politician, a privatized company or a questionable licence"
+          },
+          {
+            "name": "founder",
+            "type": "integer",
+            "description": "1 if the person founded the company"
+          },
+          {
+            "name": "generationofinheritance",
+            "type": "string",
+            "description": "Generation of inheritance"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Sector of the main company"
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Company mainly associated with the wealth"
+          },
+          {
+            "name": "companytype",
+            "type": "string",
+            "description": "Whether the company was new, acquired or privatized"
+          },
+          {
+            "name": "relationshiptocompany",
+            "type": "string",
+            "description": "Relationship to the company, such as founder or executive"
+          },
+          {
+            "name": "foundingdate",
+            "type": "integer",
+            "description": "Year the company was founded"
+          },
+          {
+            "name": "gdpcurrentus",
+            "type": "number",
+            "description": "GDP of the country, current US dollars (World Bank)"
+          },
+          {
+            "name": "sourceofwealth",
+            "type": "string",
+            "description": "Source of wealth as reported by Forbes"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Extra information"
+          },
+          {
+            "name": "notes2",
+            "type": "string",
+            "description": "Extra information"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Web page or article used as a source"
+          },
+          {
+            "name": "source_2",
+            "type": "string",
+            "description": "Web page or article used as a source"
+          },
+          {
+            "name": "source_3",
+            "type": "string",
+            "description": "Web page or article used as a source"
+          },
+          {
+            "name": "source_4",
+            "type": "string",
+            "description": "Web page or article used as a source"
+          }
+        ]
+      }
+    },
+    {
+      "name": "billionaires-excel",
+      "path": "Billionaires1996,2001and2014updated.xlsx",
+      "title": "The same table in Excel, with variable descriptions",
+      "description": "The original file from the Peterson Institute.",
+      "format": "xlsx",
+      "bytes": 482381
+    },
+    {
+      "name": "billionaires-all-years",
+      "path": "Billionaires1996-2014.dta",
+      "title": "Every year from 1996 to 2015 (Stata)",
+      "description": "The Forbes lists for every year to September 2015, with fewer details per person.",
+      "format": "dta",
+      "bytes": 4089306
+    },
+    {
+      "name": "billionaires-detail",
+      "path": "Billionaires-2001and2014detail.dta",
+      "title": "Detailed table for 1996, 2001 and 2014 (Stata)",
+      "description": "The detailed data in Stata format.",
+      "format": "dta",
+      "bytes": 5476218
+    },
+    {
+      "name": "guide",
+      "path": "Guide to Billionaires Characteristics Database.pdf",
+      "title": "Guide to the files and variables",
+      "description": "What each file and column holds.",
+      "format": "pdf",
+      "bytes": 112098
+    }
+  ]
+}
